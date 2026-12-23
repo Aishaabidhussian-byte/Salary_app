@@ -1,0 +1,8 @@
+Ini, TOML
+[theme]
+base = "light"
+backgroundColor = "#EAE4DC"
+secondaryBackgroundColor = "#DDD4C8"
+textColor = "#1C1917"
+primaryColor = "#4A2511"
+font = "sans serif"
