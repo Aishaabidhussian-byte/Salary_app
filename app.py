@@ -110,6 +110,14 @@ st.markdown(
     background: #2B2420 !important;
     border-color: #514942 !important;
 }
+div[data-testid="stAlert"],
+div[data-testid="stAlert"] > div,
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span {
+    background-color: #243B2E !important;
+    color: #F4F7F5 !important;
+    border-color: #3E634E !important;
+}
     </style>
     """,
     unsafe_allow_html=True,
